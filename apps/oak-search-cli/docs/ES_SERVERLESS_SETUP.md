@@ -67,7 +67,7 @@ Run the E2E connection test to verify your setup:
 
 ```bash
 cd apps/oak-search-cli
-pnpm test:e2e:es
+pnpm pnpm es:status
 ```
 
 Expected output:
@@ -87,7 +87,7 @@ Once the connection is verified, create the required indexes:
 # Run the elastic setup script
 ELASTICSEARCH_URL=https://your-elasticsearch-url-here
 ELASTICSEARCH_API_KEY=your_elasticsearch_api_key_here
-pnpm elastic:setup
+pnpm pnpm es:setup
 ```
 
 This will create:
